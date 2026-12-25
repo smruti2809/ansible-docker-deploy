@@ -13,7 +13,7 @@
         that:
           - "'Docker version' in docker_version.stdout"
 
-        - name: Get docker service state
+    - name: Get docker service state
       ansible.builtin.systemd:
         name: docker
       register: docker_status
